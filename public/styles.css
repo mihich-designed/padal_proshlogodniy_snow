@@ -44,8 +44,8 @@ main { flex: 1; display: grid; place-content: center; padding: 25px 32px 38px; p
   inset: 0;
   overflow: hidden;
   z-index: -2;
-  /* Исходный кадр без фильтров и осветляющих слоёв. */
-  background: #586771 url('media/winter-background.png') center / cover no-repeat;
+  /* Зимний пейзаж без персонажей; снег анимируется отдельным слоем. */
+  background: #586771 url('media/winter-landscape.png') center / cover no-repeat;
 }
 .welcome { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: clamp(32px, 6vw, 90px); width: min(1110px, calc(100vw - 64px)); padding: 15px 0 30px; }
 .welcome-copy { padding: 30px; border-radius: 30px 35px 27px 32px; background: #293539e8; box-shadow: inset 1px 2px 3px #8e99974a, 0 12px 30px #222b3040; }
